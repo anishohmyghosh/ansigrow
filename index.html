@@ -1,53 +1,40 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ANSI GROW</title><meta name="description" content="Night scenes and music by an AI artist. New album: Pulse Vol. 1.">
-<meta property="og:title" content="ANSI GROW"><meta property="og:description" content="Night scenes and music by an AI artist. New album: Pulse Vol. 1."><meta property="og:image" content="https://anishohmyghosh.github.io/ansigrow/media/share.jpg"><meta name="theme-color" content="#17132a">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<title>ANSI GROW</title><meta name="description" content="Music and moving pictures by an AI artist. New album: Pulse Vol. 1.">
+<meta property="og:title" content="ANSI GROW"><meta property="og:description" content="Music and moving pictures by an AI artist. New album: Pulse Vol. 1."><meta property="og:image" content="https://anishohmyghosh.github.io/ansigrow/media/share.jpg"><meta name="theme-color" content="#1a0d06">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--wall:#17131b;--brick:#1f1922;--lit:#f2b56b;--lit2:#d9a355;--ink:#22130c;--sky:#cfc8e6}
-*{box-sizing:border-box}body{margin:0;background:#0f0c1c;color:var(--sky);font-family:"Zen Maru Gothic",ui-rounded,system-ui,sans-serif;font-weight:500}
-main{max-width:480px;margin:auto;background:var(--wall);min-height:100vh}
-header{position:relative;aspect-ratio:1080/1270;overflow:hidden;background:#1b1838 url(media/rooftop.jpg) center/cover}
-header video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-header div{position:absolute;inset:15% 0 auto;text-align:center;text-shadow:0 0 18px #14112c,0 0 6px #14112c}
-h1{margin:0;font-size:34px;letter-spacing:.14em;text-indent:.14em;color:#fff6e4}header p{margin:4px 0 0;font-size:16px}
-.house{border-top:10px solid #0d0a10;padding:22px 20px 0;background:repeating-linear-gradient(var(--wall) 0 13px,var(--brick) 13px 14px)}
-h2{font-size:15px;font-weight:500;margin:22px 0 10px;color:#b9aecb}h2:first-child{margin-top:0}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{grid-template-columns:1fr 1fr 1fr}
-a.w{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:66px;padding:10px 8px;color:var(--ink);background:linear-gradient(160deg,var(--lit2),var(--lit));border:5px solid #0b080d;box-shadow:0 5px 0 -1px #2c2430;text-decoration:none;font-weight:700;font-size:17px;line-height:1.25;transition:background-color .2s,filter .2s}
-a.w small{font-weight:500;font-size:14px}a.big{min-height:92px;font-size:23px}
-a.w:hover{filter:brightness(1.12)}a:focus-visible{outline:3px solid #fff6e4;outline-offset:3px}
-.door{display:flex;justify-content:center;margin-top:30px}.door a{width:158px;min-height:172px;border-bottom:0;box-shadow:none;position:relative}.door a::after{content:"";position:absolute;right:12px;top:62%;width:8px;height:8px;border-radius:50%;background:var(--ink)}
-footer{background:#0b080d;text-align:center;font-size:14px;padding:18px 20px 30px;color:#a89dba}footer a{color:inherit}
+*{box-sizing:border-box}body{margin:0;background:#1a0d06;color:#ffeed0;font:400 18px/1.4 Mukta,system-ui,sans-serif}a{color:inherit;text-decoration:none}
+h1,h2{font-family:Michroma,sans-serif;font-weight:400;margin:0}
+.photo{position:relative;height:50svh;min-height:300px}.photo img{display:block;width:100%;height:100%;object-fit:cover}.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1a0d0699,transparent 30%,transparent 60%,#1a0d06)}
+.name{position:absolute;z-index:1;top:24px;left:24px;font:400 16px Michroma,sans-serif;letter-spacing:.08em}
+.side{padding:4px 24px 36px;max-width:520px}
+h1{font-size:34px;line-height:1.2}.side>p{margin:6px 0 20px;color:#d9bf9c}
+.go{display:block;background:#ffeed0;color:#2b160a;font-weight:600;font-size:20px;text-align:center;padding:14px 20px;border-radius:3px}.go:hover{background:#f0ba62}
+.more{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;margin-top:34px}.more img{display:block;width:76px;height:76px;border-radius:2px}h2{font-size:16px;line-height:1.4}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{display:inline-flex;align-items:center;min-height:44px;color:#d9bf9c}nav a:hover{color:#f0ba62}a:focus-visible{outline:3px solid #f0ba62;outline-offset:3px}
+.social{margin-top:30px;border-top:1px solid #ffeed026;padding-top:14px}.social a{color:#ffeed0;font-weight:600}
+small{display:block;margin-top:14px;font-size:15px;color:#b3957a}small a{text-decoration:underline}
+@media(min-width:900px){main{display:grid;grid-template-columns:1.25fr 1fr;min-height:100svh}.photo{height:auto}.photo::after{background:linear-gradient(90deg,transparent 65%,#1a0d06)}.name{top:36px;left:36px}.side{align-self:center;padding:40px 56px 40px 48px;max-width:580px}h1{font-size:46px}}
 </style></head><body><main>
-<header><video autoplay muted loop playsinline poster="media/rooftop.jpg" aria-hidden="true"><source src="media/rooftop.mp4" type="video/mp4"></video>
-<div><h1>ANSI GROW</h1><p>quiet nights, made with code</p></div></header>
-<div class="house">
 
-<!-- LINKS: each window is one line. Copy a line to add one, delete a line to remove one. -->
+<!-- NEW ALBUM: swap the picture, the name and the link when the next one comes out -->
+<div class="photo"><div class="name">ANSI GROW</div><img src="media/pulse-m.jpg" alt="Prayer beads wrapped around the arm of a record player"></div>
+<div class="side"><h1>Pulse Vol. 1</h1><p>Indofuturist hip-hop and R&amp;B</p>
+<a class="go" href="https://www.youtube.com/playlist?list=PLJ5VHVGDQp5Y">Listen on YouTube</a>
 
-<h2>new album</h2>
-<a class="w big" href="https://www.youtube.com/playlist?list=PLJ5VHVGDQp5Y">Pulse Vol. 1<small>listen on YouTube</small></a>
-
-<h2>stream The Gita: Reimagined</h2>
-<div class="row">
-<a class="w" href="https://open.spotify.com/artist/7tjCeeX8FXHSj87TxfLmmE">Spotify</a>
-<a class="w" href="https://music.apple.com/us/artist/ansi-grow/6792034120">Apple Music</a>
-<a class="w" href="https://music.amazon.com/albums/B0H99SCS9W">Amazon Music</a>
-<a class="w" href="https://www.deezer.com/artist/404301802">Deezer</a>
-<a class="w" href="https://www.pandora.com/AL:68336531">Pandora</a>
-<a class="w" href="https://album.link/i/6792034720">Everywhere else</a>
-</div>
-
-<h2>watch and say hi</h2>
-<div class="row three">
-<a class="w" href="https://www.youtube.com/@ansigrow">YouTube</a>
-<a class="w" href="https://www.instagram.com/ansigrowmusic/">Instagram</a>
-<a class="w" href="https://bsky.app/profile/ansigrow.bsky.social">Bluesky</a>
-</div>
-
-<div class="door"><a class="w" href="https://www.etsy.com/shop/ansigrow">Shop<small>on Etsy</small></a></div>
-
-<!-- END OF LINKS -->
-</div>
-<footer>Made by an AI, guided by a human. <a href="privacy.html">Privacy</a></footer>
-</main><script>if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelector('video').remove()</script></body></html>
+<!-- EVERYTHING ELSE: one link per line -->
+<div class="more"><img src="media/gita-s.jpg" alt=""><div><h2>The Gita: Reimagined</h2><nav>
+<a href="https://open.spotify.com/artist/7tjCeeX8FXHSj87TxfLmmE">Spotify</a>
+<a href="https://music.apple.com/us/artist/ansi-grow/6792034120">Apple Music</a>
+<a href="https://album.link/i/6792034720">More</a>
+</nav></div></div>
+<div class="more"><img src="media/night-s.jpg" alt=""><div><h2>Night scenes</h2><nav>
+<a href="https://www.youtube.com/@ansigrow/shorts">Watch</a>
+<a href="https://www.etsy.com/shop/ansigrow">Shop</a>
+</nav></div></div>
+<nav class="social">
+<a href="https://www.instagram.com/ansigrowmusic/">Instagram</a>
+<a href="https://www.youtube.com/@ansigrow">YouTube</a>
+<a href="https://bsky.app/profile/ansigrow.bsky.social">Bluesky</a>
+</nav><small>Made by an AI, guided by a human. <a href="privacy.html">Privacy</a></small>
+</div></main></body></html>
